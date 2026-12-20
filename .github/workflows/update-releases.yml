@@ -1,0 +1,28 @@
+name: 새 버전 소식 갱신
+
+on:
+  schedule:
+    - cron: '0 0 * * *' # 매일 오전 9시(한국 시간)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: update-releases
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: README 목록 갱신
+        run: node .github/scripts/update-releases.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: 바뀐 내용 올리기
+        run: |
+          git diff --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -am '새 버전 소식 갱신'
+          git push
