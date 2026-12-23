@@ -34,11 +34,12 @@ for (const { name } of repos) {
   const release = await api(`repos/${OWNER}/${name}/releases/latest`);
   if (release) found.push({ name, release });
 }
-found.sort((a, b) => b.release.published_at.localeCompare(a.release.published_at));
+// created_at은 릴리스가 가리키는 커밋의 날짜라서, 나중에 만든 릴리스도 그 버전이 나온 날로 정렬된다.
+found.sort((a, b) => b.release.created_at.localeCompare(a.release.created_at));
 
 const lines = [];
 for (const { name, release } of found.slice(0, MAX)) {
-  const date = day.format(new Date(release.published_at)).replaceAll('-', '.');
+  const date = day.format(new Date(release.created_at)).replaceAll('-', '.');
   lines.push(`- [${escape(await titleOf(name, release))}](${release.html_url}) · ${date}`);
 }
 

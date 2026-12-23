@@ -1,6 +1,7 @@
 # 안녕하세요. 은율입니다.
 
 웹 서비스와 게임, 안드로이드 앱을 만들고 있어요.
+만든 게임과 웹 서비스는 [개발 명세서](https://eunyool10.github.io/DevelopmentSpecification/)에 작품마다 정리해 두었어요.
 
 ## 기술 스택
 
@@ -23,7 +24,9 @@
 ## 새 버전 소식
 
 <!-- RELEASE-LIST:START -->
-- [골목 뽑기방 1.24.0](https://github.com/EunYool10/GolmokClaw/releases/tag/v1.24.0) · 2026.12.23
+- [골목 뽑기방 1.24.1](https://github.com/EunYool10/GolmokClaw/releases/tag/v1.24.1) · 2026.12.23
 - [마지막 방 1.5.2](https://github.com/EunYool10/LastRoom/releases/tag/v1.5.2) · 2026.12.13
-- [AI 충격 감지 경보 앱 2.3.0](https://github.com/EunYool10/KTAIContest-Submission/releases/tag/v2.3.0) · 2026.11.29
+- [계란이의 모험 4.1.1](https://github.com/EunYool10/Egggame/releases/tag/v4.1.1) · 2026.12.13
+- [창의경영고 분실물 센터 2.2.1](https://github.com/EunYool10/changui-lost-found/releases/tag/v2.2.1) · 2026.12.02
+- [상큼 과일 아케이드 존 3.41.1](https://github.com/EunYool10/FruitArcade/releases/tag/v3.41.1) · 2026.11.30
 <!-- RELEASE-LIST:END -->
