@@ -23,7 +23,7 @@
 ## 새 버전 소식
 
 <!-- RELEASE-LIST:START -->
-- [골목 뽑기방 1.23.0](https://github.com/EunYool10/GolmokClaw/releases/tag/v1.23.0) · 2026.12.22
+- [골목 뽑기방 1.24.0](https://github.com/EunYool10/GolmokClaw/releases/tag/v1.24.0) · 2026.12.23
 - [마지막 방 1.5.2](https://github.com/EunYool10/LastRoom/releases/tag/v1.5.2) · 2026.12.13
 - [AI 충격 감지 경보 앱 2.3.0](https://github.com/EunYool10/KTAIContest-Submission/releases/tag/v2.3.0) · 2026.11.29
 <!-- RELEASE-LIST:END -->
