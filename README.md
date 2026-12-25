@@ -24,8 +24,8 @@
 ## 새 버전 소식
 
 <!-- RELEASE-LIST:START -->
-- [골목 뽑기방 1.24.1](https://github.com/EunYool10/GolmokClaw/releases/tag/v1.24.1) · 2026.12.23
-- [마지막 방 1.5.2](https://github.com/EunYool10/LastRoom/releases/tag/v1.5.2) · 2026.12.13
+- [골목 뽑기방 1.25.0](https://github.com/EunYool10/GolmokClaw/releases/tag/v1.25.0) · 2026.12.25
+- [마지막 방 1.6.0](https://github.com/EunYool10/LastRoom/releases/tag/v1.6.0) · 2026.12.24
 - [계란이의 모험 4.1.1](https://github.com/EunYool10/Egggame/releases/tag/v4.1.1) · 2026.12.13
 - [창의경영고 분실물 센터 2.2.1](https://github.com/EunYool10/changui-lost-found/releases/tag/v2.2.1) · 2026.12.02
 - [상큼 과일 아케이드 존 3.41.1](https://github.com/EunYool10/FruitArcade/releases/tag/v3.41.1) · 2026.11.30
