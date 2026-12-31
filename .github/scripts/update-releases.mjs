@@ -1,47 +1,31 @@
-// 공개 저장소마다 가장 최근 릴리스를 하나씩 모아 README.md의 RELEASE-LIST 자리에 적는다.
+// 개발 명세서의 작품 자료에서 작품마다 가장 최근 버전을 하나씩 모아 README.md의 RELEASE-LIST 자리에 적는다.
 import { readFile, writeFile } from 'node:fs/promises';
 
-const OWNER = process.env.GITHUB_REPOSITORY_OWNER || 'EunYool10';
+const SOURCE = 'https://raw.githubusercontent.com/EunYool10/DevelopmentSpecification/main/data/projects.json';
 const MAX = 5;
 const START = '<!-- RELEASE-LIST:START -->';
 const END = '<!-- RELEASE-LIST:END -->';
 
-// 없는 자료(404)는 null, 그 밖의 오류는 던져서 목록이 비워지지 않게 한다.
-async function api(path, accept = 'application/vnd.github+json') {
-  const headers = { Accept: accept, 'User-Agent': 'profile-readme' };
-  if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
-  const res = await fetch(`https://api.github.com/${path}`, { headers });
-  if (res.status === 404) return null;
-  if (!res.ok) throw new Error(`${path}: ${res.status}`);
-  return accept.includes('raw') ? res.text() : res.json();
-}
+const res = await fetch(SOURCE);
+if (!res.ok) throw new Error(`${SOURCE}: ${res.status}`);
+const { projects } = await res.json();
 
-// 릴리스 이름이 "2.3.0"처럼 번호뿐이면 그 저장소 README의 제목을 앞에 붙인다.
-async function titleOf(repo, release) {
-  const name = (release.name || release.tag_name).trim();
-  if (!/^v?\d/i.test(name)) return name;
-  const readme = await api(`repos/${OWNER}/${repo}/readme`, 'application/vnd.github.raw+json');
-  const heading = readme?.match(/^#\s+(.+)$/m)?.[1].trim();
-  return `${heading || repo} ${name.replace(/^v/i, '')}`;
-}
-
-const day = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Seoul', dateStyle: 'short' });
-const escape = (text) => text.replace(/[\\[\]<>*_`]/g, '\\$&');
-
-const repos = (await api(`users/${OWNER}/repos?per_page=100&type=owner`)).filter((r) => !r.fork);
 const found = [];
-for (const { name } of repos) {
-  const release = await api(`repos/${OWNER}/${name}/releases/latest`);
-  if (release) found.push({ name, release });
+for (const { name, demoUrl, githubUrl, changelog } of projects) {
+  // 버전 번호가 없는 기록은 건너뛴다.
+  const [latest] = (changelog ?? [])
+    .filter((entry) => entry.version && entry.date)
+    .sort((a, b) => b.date.localeCompare(a.date));
+  const url = demoUrl || githubUrl;
+  if (latest && url) found.push({ title: `${name.ko} ${latest.version}`, url, date: latest.date });
 }
-// created_at은 릴리스가 가리키는 커밋의 날짜라서, 나중에 만든 릴리스도 그 버전이 나온 날로 정렬된다.
-found.sort((a, b) => b.release.created_at.localeCompare(a.release.created_at));
+if (!found.length) throw new Error('버전 기록을 찾지 못했습니다.');
+found.sort((a, b) => b.date.localeCompare(a.date));
 
-const lines = [];
-for (const { name, release } of found.slice(0, MAX)) {
-  const date = day.format(new Date(release.created_at)).replaceAll('-', '.');
-  lines.push(`- [${escape(await titleOf(name, release))}](${release.html_url}) · ${date}`);
-}
+const escape = (text) => text.replace(/[\\[\]<>*_`]/g, '\\$&');
+const lines = found
+  .slice(0, MAX)
+  .map(({ title, url, date }) => `- [${escape(title)}](${url}) · ${date.replaceAll('-', '.')}`);
 
 const readme = await readFile('README.md', 'utf8');
 const from = readme.indexOf(START);
