@@ -19,6 +19,7 @@
 | 프로젝트 | 소개 | 상태 |
 | :--- | :--- | :--- |
 | **[SchoolFix AI](https://schoolfix-79e7.onrender.com/)** | 학교의 고장 난 곳을 익명으로 신고하고 고치는 과정을 보는 웹 서비스 | 운영 중 |
+| **[상큼 과일 아케이드 존](https://eunyool10.github.io/FruitArcade/)** | 과일 미니게임 아홉 가지를 모은 웹 아케이드 | 운영 중 |
 | **[마녀의 물약 상점](https://github.com/Smart-IT-Department-11th-Cohort/witch-potion-shop)** (가제) | 낮에는 물약 가게, 밤에는 사냥을 하는 가게 경영 액션 게임 | 기획 중 |
 | **[창변(創變)](https://github.com/EunYool10/Emergency-lights)** | 3D 공포 게임 | 진행 중 |
 | **[10분 토론](https://eunyool10.github.io/ai-debate-app/)** | 찬성과 반대로 나뉘어 실시간으로 토론하던 교육용 웹 | 서비스 종료 |
@@ -31,7 +32,6 @@
 | :--- | :--- |
 | **[골목 뽑기방](https://eunyool10.github.io/GolmokClaw/)** | 늦은 밤 골목의 작은 인형뽑기 가게를 돌아다니는 3D 게임 |
 | **[마지막 방](https://eunyool10.github.io/LastRoom/)** | 남겨진 물건으로 마지막 이야기를 듣는 1인칭 추리 게임 |
-| **[상큼 과일 아케이드 존](https://eunyool10.github.io/FruitArcade/)** | 과일 미니게임 아홉 가지를 모은 웹 아케이드 |
 | **[계란이의 모험](https://eunyool10.github.io/Egggame/)** | 세 시대의 계란이가 엄마 품을 찾아 떠나는 선택형 이야기 게임 |
 | **[논리 미궁: 대우의 열쇠](https://eunyool10.github.io/LogicMaze/)** | 원래 명제의 대우를 골라 미궁을 탈출하는 논리 퀴즈 게임 |
 
