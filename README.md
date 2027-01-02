@@ -20,7 +20,7 @@
 | :--- | :--- | :--- |
 | **[SchoolFix AI](https://schoolfix-79e7.onrender.com/)** | 학교의 고장 난 곳을 익명으로 신고하고 고치는 과정을 보는 웹 서비스 | 운영 중 |
 | **[마녀의 물약 상점](https://github.com/Smart-IT-Department-11th-Cohort/witch-potion-shop)** (가제) | 낮에는 물약 가게, 밤에는 사냥을 하는 가게 경영 액션 게임 | 기획 중 |
-| **[Emergency-lights](https://github.com/EunYool10/Emergency-lights)** | 여럿이 함께 기여하고, 기여자 목록이 커밋 기록으로 갱신되는 저장소 | 진행 중 |
+| **[창변(創變)](https://github.com/EunYool10/Emergency-lights)** | 3D 공포 게임 | 진행 중 |
 | **[10분 토론](https://eunyool10.github.io/ai-debate-app/)** | 찬성과 반대로 나뉘어 실시간으로 토론하던 교육용 웹 | 서비스 종료 |
 
 ## 개인 프로젝트
