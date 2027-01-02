@@ -50,7 +50,7 @@
 ## 새 버전 소식
 
 <!-- RELEASE-LIST:START -->
-- [골목 뽑기방 1.28.0](https://eunyool10.github.io/GolmokClaw/) · 2027.01.01
+- [골목 뽑기방 1.30.0](https://eunyool10.github.io/GolmokClaw/) · 2027.01.01
 - [상큼 과일 아케이드 존 4.0.2](https://eunyool10.github.io/FruitArcade/) · 2027.01.01
 - [한 해 뒤의 나에게 2.1.0](https://eunyool10.github.io/one-year-diary/) · 2027.01.01
 - [마지막 방 — 특수청소부의 기록 1.6.0](https://eunyool10.github.io/LastRoom/) · 2026.12.24
