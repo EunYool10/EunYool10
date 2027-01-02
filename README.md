@@ -18,11 +18,11 @@
 
 | 프로젝트 | 소개 | 상태 |
 | :--- | :--- | :--- |
-| **[SchoolFix AI](https://schoolfix-79e7.onrender.com/)** | 학교의 고장 난 곳을 익명으로 신고하고 고치는 과정을 보는 웹 서비스 | 운영 중 |
-| **[상큼 과일 아케이드 존](https://eunyool10.github.io/FruitArcade/)** | 과일 미니게임 아홉 가지를 모은 웹 아케이드 | 운영 중 |
 | **[마녀의 물약 상점](https://github.com/Smart-IT-Department-11th-Cohort/witch-potion-shop)** (가제) | 낮에는 물약 가게, 밤에는 사냥을 하는 가게 경영 액션 게임 | 기획 중 |
 | **[창변(創變)](https://github.com/EunYool10/Emergency-lights)** | 3D 공포 게임 | 진행 중 |
 | **[10분 토론](https://eunyool10.github.io/ai-debate-app/)** | 찬성과 반대로 나뉘어 실시간으로 토론하던 교육용 웹 | 서비스 종료 |
+| **[SchoolFix AI](https://schoolfix-79e7.onrender.com/)** | 학교의 고장 난 곳을 익명으로 신고하고 고치는 과정을 보는 웹 서비스 | 운영 중 |
+| **[상큼 과일 아케이드 존](https://eunyool10.github.io/FruitArcade/)** | 과일 미니게임 아홉 가지를 모은 웹 아케이드 | 운영 중 |
 
 ## 개인 프로젝트
 
@@ -32,21 +32,21 @@
 | :--- | :--- |
 | **[골목 뽑기방](https://eunyool10.github.io/GolmokClaw/)** | 늦은 밤 골목의 작은 인형뽑기 가게를 돌아다니는 3D 게임 |
 | **[마지막 방](https://eunyool10.github.io/LastRoom/)** | 남겨진 물건으로 마지막 이야기를 듣는 1인칭 추리 게임 |
-| **[계란이의 모험](https://eunyool10.github.io/Egggame/)** | 세 시대의 계란이가 엄마 품을 찾아 떠나는 선택형 이야기 게임 |
 | **[논리 미궁: 대우의 열쇠](https://eunyool10.github.io/LogicMaze/)** | 원래 명제의 대우를 골라 미궁을 탈출하는 논리 퀴즈 게임 |
+| **[계란이의 모험](https://eunyool10.github.io/Egggame/)** | 세 시대의 계란이가 엄마 품을 찾아 떠나는 선택형 이야기 게임 |
 
 ### 웹과 앱
 
 | 프로젝트 | 소개 |
 | :--- | :--- |
-| **[창의경영고 분실물 센터](https://eunyool10.github.io/changui-lost-found/)** | 잃어버린 물건을 신고하고 주운 물건을 올리는 앱 |
-| **[창의경영고 학사 달력](https://eunyool10.github.io/changui-academic-calendar/)** | 창의경영고등학교 2026학년도 학사 일정을 보는 달력 |
-| **[AI 충격 감지 경보 앱](https://eunyool10.github.io/KTAIContest-Submission/)** | 넘어지거나 큰 충격을 받으면 보호자에게 알리는 안드로이드 앱 |
-| **[펄스](https://pulse-4xco.onrender.com/)** | 아티스트와 팬이 1:1 대화방처럼 메시지를 주고받는 서비스 |
-| **[AI Hub](https://eunyool10.github.io/AI-Hub-By-EunYool/)** | 분야별 AI 도구를 검색하고 비교하는 모음 |
-| **[한 해 뒤의 나에게](https://eunyool10.github.io/one-year-diary/)** | 하루 한 문장을 쓰고 1년 뒤에 다시 읽는 일기 |
-| **[강촌, 다시 떠나는 여행](https://eunyool10.github.io/gangchon/)** | 북한강 물가 마을 강촌을 소개하는 여행 누리집 |
 | **[새해 카운트다운](https://eunyool10.github.io/new-year-countdown/)** | 새해 첫날 0시까지 남은 시간을 서울 시간으로 세는 웹 |
+| **[펄스](https://pulse-4xco.onrender.com/)** | 아티스트와 팬이 1:1 대화방처럼 메시지를 주고받는 서비스 |
+| **[강촌, 다시 떠나는 여행](https://eunyool10.github.io/gangchon/)** | 북한강 물가 마을 강촌을 소개하는 여행 누리집 |
+| **[창의경영고 학사 달력](https://eunyool10.github.io/changui-academic-calendar/)** | 창의경영고등학교 2026학년도 학사 일정을 보는 달력 |
+| **[창의경영고 분실물 센터](https://eunyool10.github.io/changui-lost-found/)** | 잃어버린 물건을 신고하고 주운 물건을 올리는 앱 |
+| **[한 해 뒤의 나에게](https://eunyool10.github.io/one-year-diary/)** | 하루 한 문장을 쓰고 1년 뒤에 다시 읽는 일기 |
+| **[AI Hub](https://eunyool10.github.io/AI-Hub-By-EunYool/)** | 분야별 AI 도구를 검색하고 비교하는 모음 |
+| **[AI 충격 감지 경보 앱](https://eunyool10.github.io/KTAIContest-Submission/)** | 넘어지거나 큰 충격을 받으면 보호자에게 알리는 안드로이드 앱 |
 
 ## 새 버전 소식
 
